@@ -9,8 +9,7 @@
     <ProjectGuid>{c643f78d-ecc9-479d-91a2-e68dbbf918ca}</ProjectGuid>
     <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
     <OutputType>Database</OutputType>
-    <RootPath>
-    </RootPath>
+    <RootPath />
     <RootNamespace>ZaawansowaneBazyDanych</RootNamespace>
     <AssemblyName>ZaawansowaneBazyDanych</AssemblyName>
     <ModelCollation>1033,CI</ModelCollation>
@@ -50,7 +49,6 @@
   </PropertyGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
-    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
     <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
     <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
   </PropertyGroup>
@@ -72,6 +70,7 @@
     <Folder Include="dbo\User Defined Types\" />
     <Folder Include="Security\" />
     <Folder Include="SalesLT\Sequences\" />
+    <Folder Include="Lab" />
   </ItemGroup>
   <ItemGroup>
     <Build Include="dbo\Tables\BuildVersion.sql" />
@@ -106,5 +105,8 @@
     <Build Include="Security\SalesLT.sql" />
     <Build Include="Security\Student_430.sql" />
     <Build Include="SalesLT\Sequences\SalesOrderNumber.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Lab\Lab3.sql" />
   </ItemGroup>
 </Project>
