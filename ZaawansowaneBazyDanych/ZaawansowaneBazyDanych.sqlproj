@@ -105,8 +105,14 @@
     <Build Include="Security\SalesLT.sql" />
     <Build Include="Security\Student_430.sql" />
     <Build Include="SalesLT\Sequences\SalesOrderNumber.sql" />
+    <None Include="Lab\Lab-5.sql" />
+    <None Include="Lab\Lab-4.sql" />
+    <None Include="Lab\Lab-2.sql" />
+    <None Include="Lab\Lab-3.sql" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Lab\Lab3.sql" />
+    <None Include="Lab\Lab4.sql" />
+    <None Include="Lab\Lab-1.sql" />
   </ItemGroup>
 </Project>
